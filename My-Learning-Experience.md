@@ -9,12 +9,13 @@ Although there are a dozen other good courses you could get, this is just a list
 
 ### Your Course Collection
 This table is to list which ones you've bought (and say if you've made progress yet) and give feeback or other suggestions.
-| You  | Ultimate Guide | Complete 2D | Complete 3D | Feedback | Other Suggestions |
-| ---- | -------------- | ----------- | ----------- | -------- | ----------------- |
-| KM  |  Own It | Own It | | | |
-| BS  |  Own It |  | Own It | | |
-| TF | Own It | Own It | Own It | | |
-| AJ | Own It | Own It | Own It | None | None |
+| You  | Ultimate Guide | Complete 2D | Complete 3D | Tetris Clone? | Feedback | Other Suggestions |
+| ---- | -------------- | ----------- | ----------- | ------------- | -------- | ----------------- |
+| KM  |  Own It | Own It | | Own It | | |
+| BS  |  Own It |  | Own It | | | |
+| TF | Own It | Own It | Own It | | | |
+| AJ | Own It | Own It | Own It | | None | None |
+| ? | ? | ? | ? | ? | ? | ? |
  * KM - I thought this much small "Tetris clone" course might be good for us too
      * https://www.udemy.com/course/make-a-tetris-style-puzzler-in-unity/
 ----
