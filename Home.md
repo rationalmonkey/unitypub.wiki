@@ -4,12 +4,8 @@
  * [[My Learning Experience]] - A place for each team member to put what they've done or tried, give feedback on how it went and if you'd recommend it to others.
  * [[Project Zero to Something]] - The homepage for our first group project, the copy-cat game.
  * [[Personal Pages]] - make a page with your tag or name and do what you want from there.
-
 ----
-
 Keith - I'm just creating a first wiki page to get us started.  
  * Using Markdown for now, but usually I like Creole better.
-
 ----
-
 [[Home]] | [[The Wall]] | [[My Learning Experience]] | [[Project Zero to Something]] | [[Personal Pages]]
