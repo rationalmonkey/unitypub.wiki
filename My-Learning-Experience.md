@@ -12,14 +12,14 @@ Although there are a dozen other good courses you could get, this is just a list
 This table is to list which ones you've bought (and say if you've made progress yet) and give feeback or other suggestions.
 | You  | Ultimate Guide | Complete 2D | Complete 3D | Tetris Clone? | Feedback | Other Suggestions |
 | ---- | -------------- | ----------- | ----------- | ------------- | -------- | ----------------- |
-| KM |  Own It | Own It | | Own It | | |
-| BS |  Own It |  | Own It | | | |
+| KM | Own It | Own It | | Own It | | |
+| BS | ? | Own It | Own It | | | |
 | TF | Own It | Own It | Own It | Own It | | |
 | AJ | Own It | Own It | Own It | | | |
 | PP | Own It | Own It | Own It | ? | ? | ? |
 | MO | Own It | Own It | Own It | Own It | ? | ? |
 | MH | Own It | ? | ? | ? | ? | ? |
-| KC | ? | ? | ? | ? | ? | ? |
+| KC | Own It | ? | ? | ? | ? | ? |
 | ? | ? | ? | ? | ? | ? | ? |
  * KM - I thought this much small "Tetris clone" course might be good for us too
      * https://www.udemy.com/course/make-a-tetris-style-puzzler-in-unity/
