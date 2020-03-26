@@ -1,8 +1,9 @@
 ----
 ## Udemy Courses
 
-Since the Udemy courses when on sale again ($11 each), here's a list of the recommended courses for the group:
+When the Udemy courses are on sale again ($11 each), here's a list of the recommended courses for the group:
  * Ultimate Guide - https://www.udemy.com/course/the-ultimate-guide-to-game-development-with-unity/
+     * THIS IS THE PRIMARY COURSE WE ARE RECOMMENDING TO START WITH!!!! (you only need to buy this one)
  * Complete 2D - https://www.udemy.com/course/unitycourse/
  * Complete 3D - https://www.udemy.com/course/unitycourse2/
 Although there are a dozen other good courses you could get, this is just a list of the top all-in-ones.
