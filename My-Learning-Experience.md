@@ -18,7 +18,7 @@ This table is to list which ones you've bought (and say if you've made progress 
 | AJ | Own It | Own It | Own It | | | |
 | PP | Own It | Own It | Own It | ? | ? | ? |
 | MO | Own It | Own It | Own It | Own It | ? | ? |
-| MH | ? | ? | ? | ? | ? | ? |
+| MH | Own It | ? | ? | ? | ? | ? |
 | KC | ? | ? | ? | ? | ? | ? |
 | ? | ? | ? | ? | ? | ? | ? |
  * KM - I thought this much small "Tetris clone" course might be good for us too
