@@ -1,5 +1,6 @@
 ## Where to go on the wiki?
 
+ * [[Dev Computer Setup]] - This page is to help you get your computer setup for using Unity.
  * [[The Wall]] - This page is for people to put ANYTHING that's relevant right now, if you put it on the wall, you want someone else to see it.
  * [[My Learning Experience]] - A place for each team member to put what they've done or tried, give feedback on how it went and if you'd recommend it to others.
  * [[Project Zero to Something]] - The homepage for our first group project, the copy-cat game.
