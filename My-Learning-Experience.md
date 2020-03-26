@@ -17,7 +17,7 @@ This table is to list which ones you've bought (and say if you've made progress 
 | TF | Own It | Own It | Own It | Own It | | |
 | AJ | Own It | Own It | Own It | | | |
 | PP | Own It | Own It | Own It | ? | ? | ? |
-| MO | ? | ? | ? | ? | ? | ? |
+| MO | Own It | Own It | Own It | Own It | ? | ? |
 | MH | ? | ? | ? | ? | ? | ? |
 | KC | ? | ? | ? | ? | ? | ? |
 | ? | ? | ? | ? | ? | ? | ? |
