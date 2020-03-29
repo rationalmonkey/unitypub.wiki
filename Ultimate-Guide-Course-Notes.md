@@ -79,7 +79,10 @@ Applied material to object
 	using left click and drag from Materials folder into scene view
 	or of course, using selection from game object properties
 	
-Created more objects and mats ...
+Created more objects and mats .
+
+Set position of Main Camera to 0, 0, -10.
+Set position of created objects to 0, 0, 0.
 
 ----
 
