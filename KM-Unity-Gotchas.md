@@ -12,6 +12,7 @@ I am also using DOTS and Terrain Tools preview packages, but I will mention issu
 
 ## Editor Changes
  * I had noticed some differences in my 2019.4 UI compared to some videos made using Unity 2018 and 2017, but I cannot remember them at the moment ... I'll try to add them if they come up again.
+ * The Terrain Tool editor has changes since early versions (see Texture Tool|Painting Textures below)
 
 ## URP Pipeline Issues
  * When I imported Space Robot Kyle from the asset store, and dragged him into the scene, he was completely purple with no textures or shading.
@@ -40,6 +41,7 @@ I am also using DOTS and Terrain Tools preview packages, but I will mention issu
  * I'd write some details I learned about using the terrain brush, once I can figure out how to get back into terrain editing and have access to it again ... Found it:
      * When you select the terrain (expand the Terrain Group and select the actual Terrain item)
      * Under the "Terrain" section is a toolbar with 5 icons ... Create Neighbor Terrains | Paint Terrain | Paint Trees | Paint Details | Terrain Settings
+
 ### Painting Terrain
  * I've used "Raise or Lower Terrain" (in the first drop-down)
      * Under the Brush Stroke, a high strength makes it make huge mountains too fast ... I changed to about 0.2
@@ -47,6 +49,17 @@ I am also using DOTS and Terrain Tools preview packages, but I will mention issu
      * Without Brush Spacing, as you move your cursor the land gets higher because it is next to (starting from) higher land ...
      * Without Brush Scatter, it creates lines as you move ...
      * With a setting of "Soft Brush" (builtin_brush_2), Brush Size 50, Brush Spacing 20, Brush Scatter 15 - I was able to make a simple hilly terrain base easily.  With the Size and Spacing but no scatter I am able to make more specific hills and mounds easily.  With 0 spacing and 0 scatter I found the tool useless except when moving or clicking very fast.
+
+### Painting Textures (using Layers)
+The Terrain Tool editor has changes since early versions, notably there isn't an "Edit Texture" button, but instead you have to manage "Layers" which have that information (and more) in them.  I'm sure I don't understand most of it yet, but here's the first thing I've learned to get my metalic ground working (using "Yughues Free PBR Metal Plates"):
+ * Select your terrain in the inspector, select "Paint Terrain" and then "Paint Texture"
+ * Expand the "Layers" section below "Stroke" and "Material"
+ * You will need to Add Layer to the Layer Palette.  Add Layer lets you pick from known Terrain Tool layers, while Create New Layer lets you build terrain tool layers out of parts (like texture and normal maps...)
+ * The top-most layer in the Layer Palette seems to be what is used by the terrain surface ...
+ * Once you select a layer you can expand the "Layer Properties" section to edit the Diffuse, Normal Map and Mask Map (and some other settings)
+ * I found that I don't actual know what "should" go in each of these because I achieved many very interesting effects by changes what when where.  For instance putting a diffuse map texture in the mask map lead to a neat non-metallic look.  While putting some "shinyness" textures in the diffuse map lead to very very specular metallic surfaces.  
+ * I achieved a metallic and not too specular look by placing the diffuse texture as diffuse, the normal map as the normal map, but then placing the normal map again as the mask map.
+ * Increasing the normal scale make the height/shadow effects much more pronounced which can be cool for certain goals.
 
 ## Random Tidbits
  * When you want to "disable" an asset in a scene (for instance the Example Assets in the URP template), select it then look in the Inspector for the check-box in the top-left corner (to the left of the object's name)
