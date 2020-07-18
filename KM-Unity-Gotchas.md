@@ -63,3 +63,6 @@ The Terrain Tool editor has changes since early versions, notably there isn't an
 
 ## Random Tidbits
  * When you want to "disable" an asset in a scene (for instance the Example Assets in the URP template), select it then look in the Inspector for the check-box in the top-left corner (to the left of the object's name)
+ * If you want to align your scene camera to match what you have in your view you can (from internet answer):
+     * Select your game camera object in the hierarchy, and use GameObject > Align View To Selected from the Unity Editor Menu (Control + Shift + F)
+     * However that only takes care of alignment, your scene view might still look different due to Projection Size, clipping planes, etc.
