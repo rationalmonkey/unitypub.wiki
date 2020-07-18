@@ -37,6 +37,13 @@ I am also using DOTS and Terrain Tools preview packages, but I will mention issu
  * If you want to see multi-scenes at once, you drag the scene from the Project|Scenes folder to the Heirarchy window.
  * Also, you must manage the "active" scene
 
+## Cameras
+ * If you want to align your scene camera to match what you have in your view you can (from internet answer):
+     * Select your game camera object in the hierarchy, and use GameObject > Align View To Selected from the Unity Editor Menu (Control + Shift + F)
+     * However that only takes care of alignment, your scene view might still look different due to Projection Size, clipping planes, etc.
+ * Creating multiple cameras is cool ... and can be swapped between programmatically ...
+     * However I haven't figured out how to change the "default" camera using the Unity editor (if you know this let me know)
+
 ## Terrain Tool
  * I'd write some details I learned about using the terrain brush, once I can figure out how to get back into terrain editing and have access to it again ... Found it:
      * When you select the terrain (expand the Terrain Group and select the actual Terrain item)
@@ -62,7 +69,5 @@ The Terrain Tool editor has changes since early versions, notably there isn't an
  * Increasing the normal scale make the height/shadow effects much more pronounced which can be cool for certain goals.
 
 ## Random Tidbits
- * When you want to "disable" an asset in a scene (for instance the Example Assets in the URP template), select it then look in the Inspector for the check-box in the top-left corner (to the left of the object's name)
- * If you want to align your scene camera to match what you have in your view you can (from internet answer):
-     * Select your game camera object in the hierarchy, and use GameObject > Align View To Selected from the Unity Editor Menu (Control + Shift + F)
-     * However that only takes care of alignment, your scene view might still look different due to Projection Size, clipping planes, etc.
+ * Disable Game Objets - When you want to "disable" an asset in a scene (for instance the Example Assets in the URP template), select it then look in the Inspector for the check-box in the top-left corner (to the left of the object's name)
+ * Copy Component Values - When using the inspector you can use "Copy Component" from  the "..." menu and then on another component in the "..." menu you will find "Past Component Values" ... very useful to move things to the same places, or whatever.
