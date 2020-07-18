@@ -71,3 +71,4 @@ The Terrain Tool editor has changes since early versions, notably there isn't an
 ## Random Tidbits
  * Disable Game Objets - When you want to "disable" an asset in a scene (for instance the Example Assets in the URP template), select it then look in the Inspector for the check-box in the top-left corner (to the left of the object's name)
  * Copy Component Values - When using the inspector you can use "Copy Component" from  the "..." menu and then on another component in the "..." menu you will find "Past Component Values" ... very useful to move things to the same places, or whatever.
+ * Don't forget that changes you make in Play mode will be lost when you stop the game.  So use this to make your play mode color more noticeable so you don't loose your work:  https://whitepotstudios.com/blog/unity-tip-play-mode-tint/
