@@ -10,4 +10,6 @@
 Keith - I'm just creating a first wiki page to get us started.  
  * Using Markdown for now, but usually I like Creole better.
 ----
+In addition to Lerp (linear interpolation), don't forget about Smooth Damp (https://docs.unity3d.com/ScriptReference/Vector3.SmoothDamp.html) and also any tween or spline library ...
+----
 [[Home]] | [[The Wall]] | [[My Learning Experience]] | [[Project Zero to Something]] | [[Personal Pages]]
